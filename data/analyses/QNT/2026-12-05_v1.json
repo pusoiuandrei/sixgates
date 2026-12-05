@@ -1,0 +1,1140 @@
+{
+ "schema_version": "sixgates-analysis-1.0",
+ "company": {
+  "name": "Quantinuum Inc.",
+  "ticker": "QNT",
+  "market": "Nasdaq (SUA)",
+  "cik": "2110105",
+  "lei": null,
+  "currency": "USD",
+  "fiscal_year_end": "decembrie",
+  "standard": "US GAAP"
+ },
+ "analysis": {
+  "date": "2026-12-05",
+  "version": 1,
+  "framework_version": "2.3",
+  "author": "sesiune SixGates (Claude) pentru Andrei Pușoiu; judecăți necompletate",
+  "status": "draft",
+  "notice": "Aritmetică cu surse și judecăți atribuite, nu sfat de investiții.",
+  "window": {
+   "from": 2024,
+   "to": 2025,
+   "years_available": 2,
+   "years_in_window": 2
+  }
+ },
+ "preanalysis": {
+  "decision": "nedecis",
+  "decided_at": null,
+  "filters": [
+   {
+    "id": "K1",
+    "name": "Record scurt sau inconsistent",
+    "state": "respinge",
+    "fact": "2 exerciții fiscale auditate publice (2024, 2025) plus 9 luni din 2026; pierdere netă în fiecare: 144,1 mil USD (2024), 192,6 mil USD (2025), 851,0 mil USD (9 luni 2026)",
+    "source": "S-1 din 2026-12-04, p. F-4 și F-36; p. 24: „We have a history of losses and expect to incur significant expenses and continuing losses for the near future.”"
+   },
+   {
+    "id": "K2",
+    "name": "Industrie în schimbare rapidă",
+    "state": "neclar",
+    "fact": "4 din 4 indicii peste prag: R&D 534,8% din venituri în 2025; primii trei clienți 71% din veniturile pe 9 luni din 2026; generații de sistem la 2 sau 3 ani (H1 2020, H2 2023, Helios 2025, Sol 2027, Apollo 2029); „Quantum computing may never achieve commercially relevant quantum advantage”. Răspunsul este al utilizatorului",
+    "source": "S-1 din 2026-12-04, p. F-4, F-47, 1, 29"
+   },
+   {
+    "id": "K3",
+    "name": "Randamente slabe pe capital",
+    "state": "respinge",
+    "fact": "ROE pe capitalul propriu de început de an: -31,0% (2024) și -62,2% (2025)",
+    "source": "S-1 din 2026-12-04, p. F-3, F-4, F-7"
+   },
+   {
+    "id": "K4",
+    "name": "Datorie",
+    "state": "trece",
+    "fact": "numerar net: nicio datorie financiară; numerar 1 936,1 mil USD la 2026-09-30; acoperirea dobânzilor formal negativă, dobânzi de 7 mii USD în 2025",
+    "source": "S-1 din 2026-12-04, p. F-34, F-6"
+   },
+   {
+    "id": "K5",
+    "name": "Diluare",
+    "state": "respinge",
+    "fact": "compensația în acțiuni 484,7 mil USD în 9 luni din 2026, de 21,75 ori veniturile; în T3 2026, 37,2 mil USD la venituri de 9,05 mil USD; seria pe 5 ani a acțiunilor diluate lipsește",
+    "source": "S-1 din 2026-12-04, p. F-36, F-38, F-66"
+   },
+   {
+    "id": "K6",
+    "name": "Candoare",
+    "state": "neclar",
+    "fact": "comunicatele de rezultate folosesc EBITDA ajustat, marjă brută ajustată și pierdere ajustată pe acțiune lângă GAAP; S-1 fără măsuri ajustate; nicio restatare; istoric public de două rapoarte trimestriale",
+    "source": "8-K din 2026-11-05, anexa 99.1; 8-K din 2026-08-11, anexa 99.1"
+   },
+   {
+    "id": "K7",
+    "name": "În afara cadrului",
+    "state": "trece",
+    "fact": "nu este bancă sau asigurător; situații auditate de Deloitte & Touche LLP pentru 2024 și 2025",
+    "source": "S-1 din 2026-12-04, p. F-2"
+   }
+  ]
+ },
+ "gates": [
+  {
+   "id": "G2",
+   "name": "Poarta 2: înțelegi afacerea",
+   "verdict": "necesita_judecata",
+   "reason": "textele porții 2 nu sunt scrise; indiciul de instabilitate este activ (pierdere în ambele exerciții disponibile)",
+   "pending_judgments": [
+    "paragraful la zece ani",
+    "cele trei moduri de a muri",
+    "clasificarea"
+   ]
+  },
+  {
+   "id": "G3",
+   "name": "Poarta 3: randamente pe capital",
+   "verdict": "date_insuficiente",
+   "reason": "2 exerciții fiscale publice, sub pragul de 7; OE negativ în ambele",
+   "pending_judgments": [
+    "categoria 2007"
+   ]
+  },
+  {
+   "id": "SURV",
+   "name": "Supraviețuire",
+   "verdict": "date_insuficiente",
+   "reason": "lipsesc zece ani de OE; fără datorie financiară, testul datoriei este trivial; consumul de numerar este arătat ca informație",
+   "pending_judgments": []
+  },
+  {
+   "id": "G4",
+   "name": "Poarta 4: moat",
+   "verdict": "date_insuficiente",
+   "reason": "sub 7 exerciții; formularul nu este completat",
+   "pending_judgments": [
+    "formularul porții 4"
+   ]
+  },
+  {
+   "id": "MGMT",
+   "name": "Management",
+   "verdict": "necesita_judecata",
+   "reason": "judecata omului lipsește; faptele sunt în scorecard, secțiunea 8",
+   "pending_judgments": [
+    "sincer și competent: da, nu, nesigur"
+   ]
+  },
+  {
+   "id": "G5",
+   "name": "Poarta 5: preț sub valoare",
+   "verdict": "inchisa",
+   "reason": "textele porții 2 lipsesc; și deschisă ar fi date insuficiente (OE negativ, două exerciții)",
+   "pending_judgments": [
+    "prețul pe care l-aș plăti"
+   ]
+  }
+ ],
+ "facts": {
+  "unit": "USD",
+  "display_scale": 1000000,
+  "display_scale_label": "milioane",
+  "years": [
+   2024,
+   2025
+  ],
+  "rows": [
+   {
+    "concept": "revenue",
+    "label": "Venituri",
+    "register": "F",
+    "unit": "USD",
+    "values": {
+     "2024": 22979000,
+     "2025": 30931000
+    },
+    "status": {
+     "2024": "ok",
+     "2025": "ok"
+    },
+    "source_tags": [
+     "us-gaap:Revenues"
+    ]
+   },
+   {
+    "concept": "operating_income",
+    "label": "Profit operațional",
+    "register": "F",
+    "unit": "USD",
+    "values": {
+     "2024": -152754000,
+     "2025": -199295000
+    },
+    "status": {
+     "2024": "ok",
+     "2025": "ok"
+    },
+    "source_tags": [
+     "us-gaap:OperatingIncomeLoss"
+    ]
+   },
+   {
+    "concept": "pretax_income",
+    "label": "Profit înainte de impozit",
+    "register": "F",
+    "unit": "USD",
+    "values": {
+     "2024": -143838000,
+     "2025": -192486000
+    },
+    "status": {
+     "2024": "ok",
+     "2025": "ok"
+    },
+    "source_tags": [
+     "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest"
+    ]
+   },
+   {
+    "concept": "income_tax",
+    "label": "Impozit pe profit",
+    "register": "F",
+    "unit": "USD",
+    "values": {
+     "2024": 233000,
+     "2025": 75000
+    },
+    "status": {
+     "2024": "ok",
+     "2025": "ok"
+    },
+    "source_tags": [
+     "us-gaap:IncomeTaxExpenseBenefit"
+    ]
+   },
+   {
+    "concept": "net_income",
+    "label": "Profit net",
+    "register": "F",
+    "unit": "USD",
+    "values": {
+     "2024": -144071000,
+     "2025": -192561000
+    },
+    "status": {
+     "2024": "ok",
+     "2025": "ok"
+    },
+    "source_tags": [
+     "us-gaap:ProfitLoss"
+    ]
+   },
+   {
+    "concept": "d_and_a",
+    "label": "Deprecieri și amortizări (D&A)",
+    "register": "F",
+    "unit": "USD",
+    "values": {
+     "2024": 32225000,
+     "2025": 29775000
+    },
+    "status": {
+     "2024": "ok",
+     "2025": "ok"
+    },
+    "source_tags": [
+     "us-gaap:DepreciationDepletionAndAmortization"
+    ]
+   },
+   {
+    "concept": "capex",
+    "label": "Capex (plăți pentru imobilizări)",
+    "register": "F",
+    "unit": "USD",
+    "values": {
+     "2024": 13982000,
+     "2025": 75077000
+    },
+    "status": {
+     "2024": "ok",
+     "2025": "suma_partiala"
+    },
+    "source_tags": [
+     "us-gaap:PaymentsToAcquireProductiveAssets",
+     "S-1 p. F-6: Payments for licensed technology"
+    ]
+   },
+   {
+    "concept": "cfo",
+    "label": "Flux de numerar din exploatare (CFO)",
+    "register": "F",
+    "unit": "USD",
+    "values": {
+     "2024": -120910000,
+     "2025": -160273000
+    },
+    "status": {
+     "2024": "ok",
+     "2025": "ok"
+    },
+    "source_tags": [
+     "us-gaap:NetCashProvidedByUsedInOperatingActivities"
+    ]
+   },
+   {
+    "concept": "sbc",
+    "label": "Compensația în acțiuni",
+    "register": "F",
+    "unit": "USD",
+    "values": {
+     "2024": 363000,
+     "2025": 0
+    },
+    "status": {
+     "2024": "suma_partiala",
+     "2025": "ok"
+    },
+    "source_tags": [
+     "S-1 p. F-6: Minority owner stock compensation expense; Honeywell stock compensation expense"
+    ]
+   },
+   {
+    "concept": "cash",
+    "label": "Numerar",
+    "register": "F",
+    "unit": "USD",
+    "values": {
+     "2024": 172343000,
+     "2025": 762642000
+    },
+    "status": {
+     "2024": "ok",
+     "2025": "ok"
+    },
+    "source_tags": [
+     "us-gaap:CashAndCashEquivalentsAtCarryingValue"
+    ]
+   },
+   {
+    "concept": "st_investments",
+    "label": "Investiții pe termen scurt",
+    "register": "F",
+    "unit": "USD",
+    "values": {
+     "2024": 0,
+     "2025": 0
+    },
+    "status": {
+     "2024": "ok",
+     "2025": "ok"
+    },
+    "source_tags": []
+   },
+   {
+    "concept": "st_borrowings",
+    "label": "Împrumuturi pe termen scurt",
+    "register": "F",
+    "unit": "USD",
+    "values": {
+     "2024": 0,
+     "2025": 0
+    },
+    "status": {
+     "2024": "ok",
+     "2025": "ok"
+    },
+    "source_tags": []
+   },
+   {
+    "concept": "ltd_current",
+    "label": "Datorie pe termen lung, partea curentă",
+    "register": "F",
+    "unit": "USD",
+    "values": {
+     "2024": 0,
+     "2025": 0
+    },
+    "status": {
+     "2024": "ok",
+     "2025": "ok"
+    },
+    "source_tags": []
+   },
+   {
+    "concept": "debt_long",
+    "label": "Datorie pe termen lung",
+    "register": "F",
+    "unit": "USD",
+    "values": {
+     "2024": 0,
+     "2025": 0
+    },
+    "status": {
+     "2024": "ok",
+     "2025": "ok"
+    },
+    "source_tags": []
+   },
+   {
+    "concept": "interest_expense",
+    "label": "Cheltuieli cu dobânzile",
+    "register": "F",
+    "unit": "USD",
+    "values": {
+     "2024": 12000,
+     "2025": 7000
+    },
+    "status": {
+     "2024": "ok",
+     "2025": "ok"
+    },
+    "source_tags": [
+     "S-1 p. F-6: Interest expense"
+    ]
+   },
+   {
+    "concept": "equity",
+    "label": "Capital propriu",
+    "register": "F",
+    "unit": "USD",
+    "values": {
+     "2024": 309526000,
+     "2025": 173652000
+    },
+    "status": {
+     "2024": "ok",
+     "2025": "ok"
+    },
+    "source_tags": [
+     "us-gaap:StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest"
+    ]
+   },
+   {
+    "concept": "temporary_equity",
+    "label": "Capital temporar (acțiuni preferențiale convertibile)",
+    "register": "F",
+    "unit": "USD",
+    "values": {
+     "2024": 689107000,
+     "2025": 1513941000
+    },
+    "status": {
+     "2024": "ok",
+     "2025": "ok"
+    },
+    "source_tags": [
+     "us-gaap:TemporaryEquityCarryingAmountAttributableToParent"
+    ]
+   },
+   {
+    "concept": "goodwill",
+    "label": "Fond comercial",
+    "register": "F",
+    "unit": "USD",
+    "values": {
+     "2024": 730083000,
+     "2025": 784822000
+    },
+    "status": {
+     "2024": "ok",
+     "2025": "ok"
+    },
+    "source_tags": [
+     "us-gaap:Goodwill"
+    ]
+   },
+   {
+    "concept": "intangibles",
+    "label": "Alte imobilizări necorporale",
+    "register": "F",
+    "unit": "USD",
+    "values": {
+     "2024": 51935000,
+     "2025": 114282000
+    },
+    "status": {
+     "2024": "ok",
+     "2025": "ok"
+    },
+    "source_tags": [
+     "us-gaap:FiniteLivedIntangibleAssetsNet"
+    ]
+   },
+   {
+    "concept": "current_assets",
+    "label": "Active curente",
+    "register": "F",
+    "unit": "USD",
+    "values": {
+     "2024": 198939000,
+     "2025": 801841000
+    },
+    "status": {
+     "2024": "ok",
+     "2025": "ok"
+    },
+    "source_tags": [
+     "us-gaap:AssetsCurrent"
+    ]
+   },
+   {
+    "concept": "current_liabilities",
+    "label": "Datorii curente",
+    "register": "F",
+    "unit": "USD",
+    "values": {
+     "2024": 30850000,
+     "2025": 56251000
+    },
+    "status": {
+     "2024": "ok",
+     "2025": "ok"
+    },
+    "source_tags": [
+     "us-gaap:LiabilitiesCurrent"
+    ]
+   },
+   {
+    "concept": "ppe_net",
+    "label": "Imobilizări corporale nete",
+    "register": "F",
+    "unit": "USD",
+    "values": {
+     "2024": 72734000,
+     "2025": 120965000
+    },
+    "status": {
+     "2024": "ok",
+     "2025": "ok"
+    },
+    "source_tags": [
+     "us-gaap:PropertyPlantAndEquipmentNet"
+    ]
+   },
+   {
+    "concept": "diluted_shares",
+    "label": "Acțiuni diluate (medie ponderată)",
+    "register": "F",
+    "unit": "acțiuni",
+    "values": {
+     "2024": 300000001,
+     "2025": 300000001
+    },
+    "status": {
+     "2024": "necesita_verificare",
+     "2025": "necesita_verificare"
+    },
+    "source_tags": [
+     "us-gaap:WeightedAverageNumberOfDilutedSharesOutstanding"
+    ]
+   },
+   {
+    "concept": "dividends_paid",
+    "label": "Dividende plătite",
+    "register": "F",
+    "unit": "USD",
+    "values": {
+     "2024": 0,
+     "2025": 0
+    },
+    "status": {
+     "2024": "ok",
+     "2025": "ok"
+    },
+    "source_tags": []
+   },
+   {
+    "concept": "share_repurchases",
+    "label": "Răscumpărări de acțiuni",
+    "register": "F",
+    "unit": "USD",
+    "values": {
+     "2024": 0,
+     "2025": 0
+    },
+    "status": {
+     "2024": "ok",
+     "2025": "ok"
+    },
+    "source_tags": []
+   }
+  ],
+  "note": "valori din S-1 depus la 2026-12-04 (nr. 0001628280-26-077513), p. F-3 la F-7, auditate; 98 din 98 de valori transcrise coincid cu XBRL companyfacts. Acțiunile diluate din 2024 și 2025 sunt ale predecesorului din Insulele Cayman și nu sunt comparabile cu acțiunile de clasa A de după IPO. Capex 2025 = 65 077 mii USD imobilizări corporale + 10 000 mii USD tehnologie licențiată. 9 luni 2026 (neauditat): venituri 22 285 mii USD, pierdere netă 850 964 mii USD, numerar 1 936 114 mii USD."
+ },
+ "gate2": {
+  "indicators": {
+   "revenue_cagr_10y": null,
+   "revenue_max_deviation_from_trend": null,
+   "operating_margin_min": -6.647547760999173,
+   "operating_margin_max": -6.44321231127348,
+   "oe_low_cv": null,
+   "loss_years": 2,
+   "instability_flag": true
+  },
+  "parameters": {
+   "instab_loss_years": 2,
+   "instab_cv_oe": 0.5,
+   "instab_revenue_deviation": 0.2
+  }
+ },
+ "gate3": {
+  "years": [
+   2024,
+   2025
+  ],
+  "rows": [
+   {
+    "metric": "oe_low",
+    "label": "OE_jos",
+    "formula": "profit net + D&A − capex total",
+    "unit": "USD",
+    "register": "C",
+    "values": {
+     "2024": -125828000,
+     "2025": -237863000
+    },
+    "flags": {}
+   },
+   {
+    "metric": "oe_high",
+    "label": "OE_sus",
+    "formula": "profit net + D&A − max(D&A, capex de menținere Greenwald); Greenwald lipsă, menținere la podeaua D&A",
+    "unit": "USD",
+    "register": "C",
+    "values": {
+     "2024": -144071000,
+     "2025": -192561000
+    },
+    "flags": {}
+   },
+   {
+    "metric": "greenwald_maintenance_capex",
+    "label": "Capex de menținere (Greenwald)",
+    "formula": "capex − max(0, Δvenituri × media(imobilizări/venituri))",
+    "unit": "USD",
+    "register": "C",
+    "values": {
+     "2024": null,
+     "2025": null
+    },
+    "flags": {
+     "2024": "lipsă: un singur an de istoric",
+     "2025": "lipsă: un singur an de istoric"
+    }
+   },
+   {
+    "metric": "fcf_simple",
+    "label": "CFO − capex (verificare)",
+    "formula": "flux din exploatare − capex total",
+    "unit": "USD",
+    "register": "C",
+    "values": {
+     "2024": -134892000,
+     "2025": -235350000
+    },
+    "flags": {}
+   },
+   {
+    "metric": "oe_low_per_share",
+    "label": "OE_jos pe acțiune diluată",
+    "formula": "OE_jos ÷ acțiuni diluate",
+    "unit": "USD/acțiune",
+    "register": "C",
+    "values": {
+     "2024": null,
+     "2025": null
+    },
+    "flags": {
+     "2024": "lipsă: baza de acțiuni s-a schimbat la IPO",
+     "2025": "lipsă: baza de acțiuni s-a schimbat la IPO"
+    }
+   },
+   {
+    "metric": "effective_tax_rate",
+    "label": "Rata efectivă de impozit",
+    "formula": "raportată de companie, limitată la 0 la 50%",
+    "unit": "%",
+    "register": "C",
+    "values": {
+     "2024": 0.0,
+     "2025": 0.0
+    },
+    "flags": {
+     "2024": "raportat -0,2%, limitat la zero"
+    }
+   },
+   {
+    "metric": "nopat",
+    "label": "NOPAT",
+    "formula": "profit operațional × (1 − rata efectivă)",
+    "unit": "USD",
+    "register": "C",
+    "values": {
+     "2024": -152754000.0,
+     "2025": -199295000.0
+    },
+    "flags": {}
+   },
+   {
+    "metric": "tangible_capital",
+    "label": "Capital investit tangibil (sfârșit de an)",
+    "formula": "(active curente − numerar excedentar) − datorii curente + imobilizări corporale nete",
+    "unit": "USD",
+    "register": "C",
+    "values": {
+     "2024": 68939579.99999999,
+     "2025": 104531620.0
+    },
+    "flags": {}
+   },
+   {
+    "metric": "roic_tangible",
+    "label": "ROIC tangibil",
+    "formula": "NOPAT ÷ capital investit tangibil la începutul anului",
+    "unit": "%",
+    "register": "C",
+    "values": {
+     "2024": null,
+     "2025": -2.890864725314544
+    },
+    "flags": {
+     "2024": "lipsă: bilanțul la 31.12.2023 nu este public"
+    }
+   },
+   {
+    "metric": "roic_with_goodwill",
+    "label": "ROIC cu fond comercial (pe prețul plătit)",
+    "formula": "NOPAT ÷ (capital tangibil + fond comercial + necorporale) la începutul anului",
+    "unit": "%",
+    "register": "C",
+    "values": {
+     "2024": null,
+     "2025": -0.23420086345549682
+    },
+    "flags": {
+     "2024": "lipsă: bilanțul la 31.12.2023 nu este public"
+    }
+   },
+   {
+    "metric": "roe_begin_equity",
+    "label": "ROE pe capitalul de început de an",
+    "formula": "profit net ÷ capital propriu la începutul anului",
+    "unit": "%",
+    "register": "C",
+    "values": {
+     "2024": -0.31008951574543003,
+     "2025": -0.6221157511808378
+    },
+    "flags": {}
+   },
+   {
+    "metric": "roe_begin_equity_incl_temporary",
+    "label": "ROE cu capitalul temporar inclus",
+    "formula": "profit net ÷ (capital propriu + capital temporar) la începutul anului",
+    "unit": "%",
+    "register": "C",
+    "values": {
+     "2024": -0.1427391014444221,
+     "2025": -0.19282459121619253
+    },
+    "flags": {}
+   },
+   {
+    "metric": "capex_to_revenue",
+    "label": "Capex / venituri",
+    "formula": "capex total ÷ venituri",
+    "unit": "%",
+    "register": "C",
+    "values": {
+     "2024": 0.6084686017668306,
+     "2025": 2.4272412789757847
+    },
+    "flags": {}
+   },
+   {
+    "metric": "operating_margin",
+    "label": "Marja operațională",
+    "formula": "profit operațional ÷ venituri",
+    "unit": "%",
+    "register": "C",
+    "values": {
+     "2024": -6.647547760999173,
+     "2025": -6.44321231127348
+    },
+    "flags": {}
+   }
+  ],
+  "incremental": {
+   "5y": {
+    "value": null,
+    "state": "lipsă: două exerciții",
+    "years": ""
+   },
+   "10y": {
+    "value": null,
+    "state": "lipsă: două exerciții",
+    "years": ""
+   }
+  },
+  "oe_low_cagr": null,
+  "share_cagr": null,
+  "roic_above_hurdle_years": 0,
+  "negligible_capital_years": 0,
+  "category": {
+   "value": null,
+   "register": "J",
+   "author": null,
+   "date": null,
+   "reason": "de completat de om"
+  }
+ },
+ "survival": {
+  "rows": [
+   {
+    "metric": "net_debt",
+    "label": "Datorie netă",
+    "formula": "datorii financiare − numerar",
+    "unit": "USD",
+    "register": "C",
+    "values": {
+     "2024": -172343000,
+     "2025": -762642000
+    },
+    "flags": {
+     "2024": "numerar net",
+     "2025": "numerar net"
+    }
+   },
+   {
+    "metric": "net_debt_to_oe_low",
+    "label": "Datorie netă / OE_jos",
+    "formula": "datorie netă ÷ OE_jos",
+    "unit": "x",
+    "register": "C",
+    "values": {
+     "2024": null,
+     "2025": null
+    },
+    "flags": {
+     "2024": "nu se aplică: numerar net, OE_jos negativ",
+     "2025": "nu se aplică: numerar net, OE_jos negativ"
+    }
+   },
+   {
+    "metric": "interest_cover",
+    "label": "Acoperirea dobânzilor",
+    "formula": "profit operațional ÷ cheltuieli cu dobânzile",
+    "unit": "x",
+    "register": "C",
+    "values": {
+     "2024": null,
+     "2025": null
+    },
+    "flags": {
+     "2024": "negativă; dobânzi de 12 mii USD",
+     "2025": "negativă; dobânzi de 7 mii USD"
+    }
+   },
+   {
+    "metric": "fcf",
+    "label": "Flux din exploatare minus capex",
+    "formula": "CFO − capex total",
+    "unit": "USD",
+    "register": "C",
+    "values": {
+     "2024": -134892000,
+     "2025": -235350000
+    },
+    "flags": {}
+   }
+  ],
+  "latest": {
+   "year": 2025,
+   "net_debt": -762642000,
+   "net_debt_to_oe_low": null,
+   "net_debt_to_min_oe_low": null,
+   "interest_cover": null,
+   "note": "la 2026-09-30: numerar 1 936 114 mii USD, fără datorie financiară; CFO − capex pe 9 luni: -294 617 mii USD; ani de numerar la ritmul T3 2026: 3,8; la ritmul celor 9 luni: 4,9"
+  },
+  "stress": {
+   "assumption": "OE scade cu 50% doi ani la rând (parametru propus)",
+   "interest_cover_after_shock": null,
+   "years_to_repay_net_debt": null,
+   "maturities_5y": null,
+   "maturities_note": "fără împrumuturi; licență de tehnologie 10,0 mil USD pe an timp de zece ani din 2025; testul de stres nu se aplică unui OE negativ"
+  },
+  "thresholds": {
+   "surv_pass_net_debt_to_oe": 2.0,
+   "surv_fail_net_debt_to_oe": 5.0,
+   "surv_pass_cover": 8.0,
+   "surv_fail_cover": 1.0,
+   "stress_cover_min": 3.0,
+   "stress_years_to_repay_max": 6.0
+  }
+ },
+ "judgments": {
+  "gate2": {
+   "ten_year_paragraph": "",
+   "three_ways_to_die": [
+    "",
+    "",
+    ""
+   ],
+   "classification": "",
+   "author": "",
+   "date": "",
+   "register": "J"
+  },
+  "gate4": {
+   "moat_sources": [],
+   "franchise_test_1991": {
+    "needed_or_desired": "",
+    "no_close_substitute": "",
+    "price_unregulated": ""
+   },
+   "capital_test_1998": "",
+   "star_manager_2007": "",
+   "direction": "",
+   "durability_years": "",
+   "author": "",
+   "date": "",
+   "register": "J"
+  },
+  "management": {
+   "candour": "",
+   "incentives": "",
+   "verdict": "",
+   "author": "",
+   "date": "",
+   "register": "J"
+  },
+  "decision_paragraph": {
+   "ten_years": "",
+   "why_moat_holds": "",
+   "price_vs_value": "",
+   "what_would_prove_me_wrong": [],
+   "closed_market_5y": "",
+   "author": "",
+   "date": "",
+   "register": "J"
+  }
+ },
+ "management_facts": {
+  "buybacks": {
+   "2024": 0,
+   "2025": 0
+  },
+  "dividends": {
+   "2024": 0,
+   "2025": 0
+  },
+  "diluted_shares": {
+   "2024": 300000001,
+   "2025": 300000001
+  },
+  "share_cagr": null,
+  "dollar_test_owner_manual": {
+   "value": null,
+   "note": "lipsă: acțiunea este cotată din 2026-06-04; testul cere cinci ani"
+  }
+ },
+ "gate5": {
+  "locked": true,
+  "lock_reason": "textele porții 2 lipsesc; OE negativ și două exerciții",
+  "inputs": {
+   "oe_low_last": -237863000,
+   "oe_high_last": -192561000,
+   "oe_low_cagr_10y": null,
+   "bond_yield": null,
+   "bond_yield_date": null,
+   "shares_outstanding": null
+  },
+  "grid": null,
+  "perpetuity_check": null,
+  "reverse_dcf": null,
+  "oe_yield": null,
+  "margin": {
+   "band": "afacere 30 la 50% (franciză 15 la 25% doar cu poarta 4 trecută)",
+   "register": "parametru propus"
+  },
+  "price_i_would_pay": {
+   "value": null,
+   "register": "J",
+   "author": null,
+   "date": null
+  },
+  "price": null,
+  "verdict": "inchisa"
+ },
+ "data_issues": [
+  {
+   "type": "blocking",
+   "concept": "istoric",
+   "period": "până în 2023",
+   "description": "emitent emerging growth company: doar două exerciții auditate (2024, 2025); situațiile pentru 2023 omise și din DRS din 2026-02-17",
+   "effect": "porțile 3, supraviețuire, 4 și 5: date insuficiente"
+  },
+  {
+   "type": "warning",
+   "concept": "us-gaap:Depreciation",
+   "period": "2024, 2025",
+   "description": "XBRL: 20 000 și 18 100 USD; nota 4 din S-1: 20,0 și 18,1 mil USD (eroare de scară); folosită valoarea din text",
+   "effect": ""
+  },
+  {
+   "type": "warning",
+   "concept": "us-gaap:EarningsPerShareDiluted",
+   "period": "2024, 2025",
+   "description": "XBRL: -480 și -640; situația rezultatelor: -0,48 și -0,64 USD pe acțiune (eroare de scară)",
+   "effect": ""
+  },
+  {
+   "type": "warning",
+   "concept": "proprietatea administratorilor",
+   "period": "2026-09-30",
+   "description": "tabelul de proprietate din S-1 arată zero acțiuni pentru administratorii neexecutivi; formularele 4 din 2026-06-08 raportează cumpărări la IPO (de exemplu 250 000 de acțiuni pentru Hal Barron); necesită verificare",
+   "effect": "faptele despre management"
+  },
+  {
+   "type": "info",
+   "concept": "diluted_shares",
+   "period": "2024, 2025",
+   "description": "300 000 001 acțiuni ale predecesorului din Cayman; din iunie 2026 clasa A a Quantinuum Inc.; serii necomparabile",
+   "effect": "K5: seria pe cinci ani lipsește"
+  },
+  {
+   "type": "info",
+   "concept": "equity",
+   "period": "2024, 2025",
+   "description": "acțiunile preferențiale convertibile (689,1 și 1 513,9 mil USD) sunt capital temporar, în afara capitalului propriu; ROE calculat în ambele variante",
+   "effect": "K3 negativ în ambele"
+  },
+  {
+   "type": "info",
+   "concept": "sbc",
+   "period": "2025, 2026",
+   "description": "zero cheltuială în 2025 (condiție de lichiditate); 447,5 mil USD în T2 2026, din care ajustări cumulative la IPO de 103,8 și 327,9 mil USD",
+   "effect": "comparabilitatea perioadelor"
+  },
+  {
+   "type": "info",
+   "concept": "putere de vot Honeywell",
+   "period": "2026-09-30",
+   "description": "S-1 dă 47,4% din puterea de vot; 124 628 729 / 265 651 920 = 46,9%; baza companiei nu este explicată",
+   "effect": ""
+  },
+  {
+   "type": "info",
+   "concept": "capitalizare",
+   "period": "2026-12-04",
+   "description": "unele surse afișează capitalizarea doar pe clasa A (45,6 mil acțiuni); structura completă are 265,8 mil acțiuni de clasa A și B",
+   "effect": "evaluarea de piață"
+  },
+  {
+   "type": "info",
+   "concept": "K4",
+   "period": "2025",
+   "description": "acoperirea dobânzilor formal negativă; tratată ca neaplicabilă (dobânzi de 7 mii USD); aceeași convenție ca în screenerul zilnic: trece (numerar net)",
+   "effect": "K4"
+  }
+ ],
+ "parameters": [
+  {
+   "name": "Fereastra de istoric",
+   "value": "10 exerciții; 7 la 9 istoric scurt; sub 7 date insuficiente; aici 2 exerciții",
+   "inspired_by": "1983, Owner's Manual 9"
+  },
+  {
+   "name": "Capex de menținere (c)",
+   "value": "interval: D&A (podea) la capex total (plafon); Greenwald lipsă (un an de istoric)",
+   "inspired_by": "1986, 2015"
+  },
+  {
+   "name": "Numerar excedentar",
+   "value": "numerar peste 2% din venituri",
+   "inspired_by": "instrument"
+  },
+  {
+   "name": "Rata de actualizare",
+   "value": "max(DGS10 5,08% la 2026-12-03, 6%) = 6%; nefolosită, poarta 5 închisă",
+   "inspired_by": "2000"
+  },
+  {
+   "name": "Supraviețuire",
+   "value": "praguri pe datorie netă / OE_jos și acoperire; neaplicabile: numerar net și OE negativ",
+   "inspired_by": "little or no debt"
+  },
+  {
+   "name": "Instabilitate (poarta 2)",
+   "value": "≥ 2 ani cu pierdere în 10; CV OE > 0,5; abatere venituri > 20%; aici activ (2 din 2 ani cu pierdere)",
+   "inspired_by": "instrument"
+  },
+  {
+   "name": "Pre-analiza",
+   "value": "K1 < 7 ani sau > 2 ani cu pierdere; K3 ROE median < 12%; K4 datorie netă > 5 × (CFO − capex) sau acoperire < 3; K5 acțiuni > +2% pe an sau compensație în acțiuni > 10% din venituri",
+   "inspired_by": "criteriile de achiziție; 2010 până la 2016; OM 10"
+  }
+ ],
+ "sources": [
+  {
+   "title": "S-1 depus 2026-12-04, 0001628280-26-077513 (sursa principală)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2110105/000162828026077513/qnt-20261204.htm",
+   "accessed": "2026-12-05"
+  },
+  {
+   "title": "10-Q pentru T3 2026, depus 2026-11-10, 0001628280-26-072454",
+   "url": "https://www.sec.gov/Archives/edgar/data/2110105/000162828026072454/qnt-20260930.htm",
+   "accessed": "2026-12-05"
+  },
+  {
+   "title": "10-Q pentru T2 2026, depus 2026-08-13, 0001628280-26-056743",
+   "url": "https://www.sec.gov/Archives/edgar/data/2110105/000162828026056743/qnt-20260630.htm",
+   "accessed": "2026-12-05"
+  },
+  {
+   "title": "Prospect 424B4, depus 2026-06-05, 0001628280-26-041003",
+   "url": "https://www.sec.gov/Archives/edgar/data/2110105/000162828026041003/quantinuum-424b4.htm",
+   "accessed": "2026-12-05"
+  },
+  {
+   "title": "Comunicat de rezultate T3 2026, anexa 99.1 la 8-K din 2026-11-05",
+   "url": "https://www.sec.gov/Archives/edgar/data/2110105/000162828026071000/q32026earningspressrelease.htm",
+   "accessed": "2026-12-05"
+  },
+  {
+   "title": "Comunicat de rezultate T2 2026, anexa 99.1 la 8-K din 2026-08-11",
+   "url": "https://www.sec.gov/Archives/edgar/data/2110105/000162828026055699/fy26q2_qntmxearningsxrelea.htm",
+   "accessed": "2026-12-05"
+  },
+  {
+   "title": "8-K din 2026-09-08 (grantul CHIPS)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2110105/000162828026060934/qnt-20260908.htm",
+   "accessed": "2026-12-05"
+  },
+  {
+   "title": "8-K din 2026-12-04 (plan de indemnizații)",
+   "url": "https://www.sec.gov/Archives/edgar/data/2110105/000162828026077449/qnt-20261201.htm",
+   "accessed": "2026-12-05"
+  },
+  {
+   "title": "DRS din 2026-02-17",
+   "url": "https://www.sec.gov/Archives/edgar/data/2110105/000162827926000199/filename1.htm",
+   "accessed": "2026-12-05"
+  },
+  {
+   "title": "SEC EDGAR companyfacts (XBRL)",
+   "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002110105.json",
+   "accessed": "2026-12-05"
+  },
+  {
+   "title": "SEC EDGAR submissions (formularele 3, 4, 13G)",
+   "url": "https://data.sec.gov/submissions/CIK0002110105.json",
+   "accessed": "2026-12-05"
+  },
+  {
+   "title": "FRED DGS10",
+   "url": "https://fred.stlouisfed.org/series/DGS10",
+   "accessed": "2026-12-05"
+  }
+ ]
+}
